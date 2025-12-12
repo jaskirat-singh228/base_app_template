@@ -1,0 +1,8 @@
+{
+  "name": "base_app_template",
+  "version": "0.0.1",
+  "description": "React Native Template",
+  "repository": "https://github.com/jaskirat-singh228/base_app_template.git",
+  "author": "Jaskirat Singh",
+  "license": "MIT"
+}
